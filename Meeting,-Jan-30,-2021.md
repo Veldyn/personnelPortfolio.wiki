@@ -1,1 +1,1 @@
-hi
+Met up today to talk about how to access PHPMyAdmin, and begin creating HTML files to create basic wireframes for our pages.
